@@ -1,0 +1,131 @@
+m255
+K3
+13
+cModel Technology
+Z0 dZ:\home\jonas\FPGA\Grafik\simulation\modelsim
+vGrafikKlocka
+IUnDI0n1WlGFdWDm?Ec?Vl0
+VU3=aXMnkBhnHh_oiRiIJn3
+Z1 dZ:\home\jonas\FPGA\Grafik\simulation\modelsim
+w1423945837
+8Z:/home/jonas/FPGA/Grafik/GrafikKlocka.v
+FZ:/home/jonas/FPGA/Grafik/GrafikKlocka.v
+L0 40
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+Z4 !s92 -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik -O0
+n@grafik@klocka
+!i10b 1
+!s100 Tj<mCkAaUTKni4DU@mZZ]2
+!s85 0
+!s108 1425081572.166000
+!s107 Z:/home/jonas/FPGA/Grafik/GrafikKlocka.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+Z:/home/jonas/FPGA/Grafik|Z:/home/jonas/FPGA/Grafik/GrafikKlocka.v|
+!s101 -O0
+vSPI_slave
+!i10b 1
+!s100 Nd7CGnEjfdk0?gcI1iN2K2
+IT1oU?=?JUDGj2>6]V1Qam2
+VnA]W8;D;TmJKZ]=z5HDha3
+R1
+Z5 w1425081559
+Z6 8Z:/home/jonas/FPGA/Grafik/SPI_slave.v
+Z7 FZ:/home/jonas/FPGA/Grafik/SPI_slave.v
+L0 1
+R2
+r1
+!s85 0
+31
+Z8 !s108 1425081572.592000
+Z9 !s107 Z:/home/jonas/FPGA/Grafik/SPI_slave.v|
+Z10 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+Z:/home/jonas/FPGA/Grafik|Z:/home/jonas/FPGA/Grafik/SPI_slave.v|
+!s101 -O0
+R3
+R4
+n@s@p@i_slave
+vSPI_tb
+!i10b 1
+!s100 Xz2OBm^:=[N?`RPi<9d>C0
+IZ4CcROf=<Zk`VN?QDJTYL2
+VnY2iT<`cEDGE1L_k;;anX0
+R1
+R5
+R6
+R7
+L0 92
+R2
+r1
+!s85 0
+31
+R8
+R9
+R10
+!s101 -O0
+R3
+R4
+n@s@p@i_tb
+vSyncGenerator
+InB?<BB9;c?]mGn[[^h?>90
+VG4MQo@bUZY^ABeM;[o]9d3
+R1
+Z11 w1424596110
+Z12 8Z:/home/jonas/FPGA/Grafik/SyncGenerator.v
+Z13 FZ:/home/jonas/FPGA/Grafik/SyncGenerator.v
+L0 1
+R2
+r1
+31
+Z14 !s108 1425081571.899000
+Z15 !s107 Z:/home/jonas/FPGA/Grafik/SyncGenerator.v|
+Z16 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+Z:/home/jonas/FPGA/Grafik|Z:/home/jonas/FPGA/Grafik/SyncGenerator.v|
+R3
+R4
+n@sync@generator
+!i10b 1
+!s100 HRB>b[SLJYbX:nhgWzhUc3
+!s85 0
+!s101 -O0
+vSyncGenerator_tb
+ITa0O:7TO[`nEjK2e5RlT71
+VB>JPf=Q0zH:GRllTRELZ31
+R1
+R11
+R12
+R13
+L0 159
+R2
+r1
+31
+R14
+R15
+R16
+R3
+R4
+n@sync@generator_tb
+!i10b 1
+!s100 zNl8Q7[ib96Z:_]E_oIjL3
+!s85 0
+!s101 -O0
+vTestScreen
+I9bPm7Y[ZIiQ@gcG4Vi<;;1
+V:R7ddSKbERBG98ihjI39T3
+R1
+w1425080961
+8Z:/home/jonas/FPGA/Grafik/Testbild.v
+FZ:/home/jonas/FPGA/Grafik/Testbild.v
+L0 1
+R2
+r1
+31
+R3
+R4
+n@test@screen
+!i10b 1
+!s100 L6h^mFfPo^>ziCFZEE3id0
+!s85 0
+!s108 1425081572.382000
+!s107 Z:/home/jonas/FPGA/Grafik/Testbild.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+Z:/home/jonas/FPGA/Grafik|Z:/home/jonas/FPGA/Grafik/Testbild.v|
+!s101 -O0

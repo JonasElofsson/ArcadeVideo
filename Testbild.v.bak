@@ -1,0 +1,70 @@
+module TestScreen(clk, VideoActive, line, pixel, R, G, B, NumberOfPixels);
+
+input wire clk;
+input wire VideoActive;
+input wire[8:0] line;
+input wire[9:0] pixel;
+output reg[7:0] R;
+output reg[7:0] G;
+output reg[7:0] B;
+
+output reg[9:0] NumberOfPixels = 10'd352;
+
+always @(posedge clk)
+begin
+	
+	NumberOfPixels <= 10'd352;
+	
+	R <= 0;
+	G <= 0;
+	B <= 0;
+	
+	if(VideoActive)
+	begin
+		if((line & 9'b000010011) == 0) //Horizontal lines
+		begin
+			R <= 255;
+			G <= 255;
+			B <= 255;
+		end
+		else if((pixel & 10'b0000010011) == 0) //Vertical lines
+		begin
+			R <= 255;
+			G <= 255;
+			B <= 255;
+		end
+		
+		if((line > 50) && (line < 60))
+		begin
+			if((pixel > 50) && (pixel < 306))
+			begin
+				R <= (pixel - 50);
+				G <= 0;
+				B <= 0;
+			end
+		end
+		
+		if((line > 150) && (line < 160))
+		begin
+			if((pixel > 50) && (pixel < 306))
+			begin
+				G <= (pixel - 50);
+				R <= 0;
+				B <= 0;
+			end
+		end
+		
+		if((line > 250) && (line < 260))
+		begin
+			if((pixel > 50) && (pixel < 306))
+			begin
+				B <= (pixel - 50);
+				G <= 0;
+				R <= 0;
+			end
+		end
+		
+	end
+end
+
+endmodule

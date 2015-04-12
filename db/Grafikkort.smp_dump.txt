@@ -1,0 +1,36 @@
+
+State Machine - |Grafikkort|SyncGenerator:inst|State
+Name State.00000011 State.00000010 State.00000001 State.00000000 
+State.00000000 0 0 0 0 
+State.00000001 0 0 1 1 
+State.00000010 0 1 0 1 
+State.00000011 1 0 0 1 
+
+State Machine - |Grafikkort|TestScreen:inst5|State
+Name State.00110110 State.00110101 State.00110100 State.00110011 State.00110010 State.00110001 State.00110000 State.00100011 State.00100010 State.00100001 State.00100000 State.00010010 State.00010001 State.00010000 State.00000000 
+State.00000000 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+State.00010000 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+State.00010001 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+State.00010010 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+State.00100000 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+State.00100001 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+State.00100010 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+State.00100011 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+State.00110000 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+State.00110001 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+State.00110010 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+State.00110011 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+State.00110100 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+State.00110101 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+State.00110110 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |Grafikkort|TestScreen:inst5|ColorState
+Name ColorState.0111 ColorState.0110 ColorState.0101 ColorState.0100 ColorState.0011 ColorState.0010 ColorState.0001 ColorState.0000 
+ColorState.0000 0 0 0 0 0 0 0 0 
+ColorState.0001 0 0 0 0 0 0 1 1 
+ColorState.0010 0 0 0 0 0 1 0 1 
+ColorState.0011 0 0 0 0 1 0 0 1 
+ColorState.0100 0 0 0 1 0 0 0 1 
+ColorState.0101 0 0 1 0 0 0 0 1 
+ColorState.0110 0 1 0 0 0 0 0 1 
+ColorState.0111 1 0 0 0 0 0 0 1 

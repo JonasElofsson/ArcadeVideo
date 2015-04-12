@@ -1,0 +1,578 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do Grafikkort_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik {Z:/home/jonas/FPGA/Grafik/SyncGenerator.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module SyncGenerator
+# -- Compiling module SyncGenerator_tb
+# 
+# Top level modules:
+# 	SyncGenerator_tb
+# vlog -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik {Z:/home/jonas/FPGA/Grafik/GrafikKlocka.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module GrafikKlocka
+# 
+# Top level modules:
+# 	GrafikKlocka
+# vlog -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik {Z:/home/jonas/FPGA/Grafik/Testbild.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module TestScreen
+# 
+# Top level modules:
+# 	TestScreen
+# vlog -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik {Z:/home/jonas/FPGA/Grafik/SPI_slave.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module SPI_slave
+# -- Compiling module SPI_tb
+# 
+# Top level modules:
+# 	SPI_tb
+# vlog -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik {Z:/home/jonas/FPGA/Grafik/Sprite.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module Sprite
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(15): (vlog-2730) Undefined variable: 'Visible'.
+# 
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(15): (vlog-2730) Undefined variable: 'PixelRAMADR'.
+# 
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(15): (vlog-2730) Undefined variable: 'SpriteLine'.
+# 
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(46): 'Visible' already declared in this scope (Sprite).
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(52): (vlog-2730) Undefined variable: 'ADR_OUT'.
+# 
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(54): 'SpriteLine' already declared in this scope (Sprite).
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(57): 'ADR_OUT' already declared in this scope (Sprite).
+# ** Error: Z:/home/jonas/FPGA/Grafik/Sprite.v(63): 'PixelRAMADR' already declared in this scope (Sprite).
+# ** Error: C:/altera/13.0sp1/modelsim_ase/win32aloem/vlog failed.
+# Error in macro ./Grafikkort_run_msim_rtl_verilog.do line 12
+# C:/altera/13.0sp1/modelsim_ase/win32aloem/vlog failed.
+#     while executing
+# "vlog -vlog01compat -work work +incdir+Z:/home/jonas/FPGA/Grafik {Z:/home/jonas/FPGA/Grafik/Sprite.v}"
+vsim work.SPI_tb
+# vsim work.SPI_tb 
+# Loading work.SPI_tb
+# Loading work.SPI_slave
+add wave -position insertpoint sim:/SPI_tb/*
+run
+run
+run
+run
+run
+run
+run
+run
+run
+restart
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+run
+# Break in Module SPI_tb at Z:/home/jonas/FPGA/Grafik/SPI_slave.v line 157
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+# Next activity is in 1 ps.
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step
+step

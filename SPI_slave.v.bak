@@ -1,0 +1,114 @@
+module SPI_slave(nCS, spi_clk, MOSI, MISO, DataIN, DataOUT, Done, clk);
+
+input wire nCS, spi_clk, MOSI, clk;
+output reg MISO;
+
+output reg Done;
+
+input wire [31:0]DataOUT;
+output [31:0]DataIN;
+
+reg [31:0]DataIN = 32'h00000000;
+
+reg [4:0]Counter = 5'b00000;
+
+reg [2:0] SCKr;  always @(posedge clk) SCKr <= {SCKr[1:0], spi_clk};
+wire SCK_risingedge = (SCKr[2:1]==2'b01);  // now we can detect SCK rising edges
+wire SCK_fallingedge = (SCKr[2:1]==2'b10);  // and falling edges
+
+reg [2:0] SSELr;  always @(posedge clk) SSELr <= {SSELr[1:0], nCS};
+wire SSEL_active = ~SSELr[1];  // SSEL is active low
+wire SSEL_startmessage = (SSELr[2:1]==2'b10);  // message starts at falling edge
+wire SSEL_endmessage = (SSELr[2:1]==2'b01);  // message stops at rising edge
+
+reg [1:0] MOSIr;  always @(posedge clk) MOSIr <= {MOSIr[0], MOSI};
+wire MOSI_data = MOSIr[1];
+
+always @(posedge clk)
+begin
+	if(SSEL_startmessage)
+	begin
+		DataIN <= 32'h00000000;
+		Counter <= 5'b00000;
+	end
+	else
+	if(SCK_risingedge & SSEL_active)
+	begin
+		Counter <= Counter + 5'b00001;
+		DataIN <= DataIN | ({31'b0000000000000000000000000000000, MOSI_data} << (Counter ^ 5'b00111));
+	end
+	else
+	begin
+		Counter <= Counter;
+		DataIN <= DataIN;
+	end
+end
+
+always @(posedge clk)
+begin
+	Done <= SSELr[1];
+end
+
+always @(posedge clk)
+begin
+	MISO <= DataOUT[Counter ^ 5'b00111];
+end
+
+endmodule
+
+module SPI_slave_tb;
+
+reg nCS, spi_clk, MOSI, clk;
+reg [31:0]DataOUT;
+wire [31:0]DataIN;
+wire MISO;
+
+SPI_slave Ss(.nCS(nCS), .spi_clk(spi_clk), .MOSI(MOSI), .MISO(MISO), .DataIN(DataIN), .DataOUT(DataOUT), .clk(clk));
+
+initial
+begin
+	clk = 0;
+	spi_clk = 0;
+	MOSI = 0;
+	nCS = 1;
+	DataOUT = 32'hF0C07050;
+	
+	#3 nCS = 0;
+	
+	#2 MOSI = 1;
+	#10 MOSI = 1;
+	#10 MOSI = 0;
+	#10 MOSI = 0;
+	#10 MOSI = 1;
+	#10 MOSI = 0;
+	#10 MOSI = 1;
+	#10 MOSI = 1;
+	#10 MOSI = 0;
+	#10 MOSI = 1;
+	#10 MOSI = 1;
+	#10 MOSI = 1;
+	#10 MOSI = 0;
+	#10 MOSI = 0;
+	#10 MOSI = 0;
+	#10 MOSI = 0;
+	#2	 nCS = 1;
+	#18 nCS = 0;
+	#10 MOSI = 1;
+	#10 MOSI = 1;
+	#10 MOSI = 1;
+	#10 MOSI = 0;
+end
+
+always
+begin
+	#7 spi_clk = 1;
+	#3 spi_clk = 0;
+end
+
+always
+begin
+	#1 clk = 1;
+	#1 clk = 0;
+end
+
+endmodule

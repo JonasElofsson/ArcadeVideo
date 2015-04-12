@@ -1,0 +1,206 @@
+# -------------------------------------------------------------------------- #
+#
+# Copyright (C) 1991-2014 Altera Corporation. All rights reserved.
+# Your use of Altera Corporation's design tools, logic functions 
+# and other software and tools, and its AMPP partner logic 
+# functions, and any output files from any of the foregoing 
+# (including device programming or simulation files), and any 
+# associated documentation or information are expressly subject 
+# to the terms and conditions of the Altera Program License 
+# Subscription Agreement, the Altera Quartus II License Agreement,
+# the Altera MegaCore Function License Agreement, or other 
+# applicable license agreement, including, without limitation, 
+# that your use is for the sole purpose of programming logic 
+# devices manufactured by Altera and sold by Altera or its 
+# authorized distributors.  Please refer to the applicable 
+# agreement for further details.
+#
+# -------------------------------------------------------------------------- #
+#
+# Quartus II 64-Bit
+# Version 14.1.0 Build 186 12/03/2014 SJ Web Edition
+# Date created = 20:01:44  February 14, 2015
+#
+# -------------------------------------------------------------------------- #
+#
+# Notes:
+#
+# 1) The default values for assignments are stored in the file:
+#		Grafikkort_assignment_defaults.qdf
+#    If this file doesn't exist, see file:
+#		assignment_defaults.qdf
+#
+# 2) Altera recommends that you do not modify this file. This
+#    file is updated automatically by the Quartus II software
+#    and any changes you make may be lost or overwritten.
+#
+# -------------------------------------------------------------------------- #
+
+
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6E22C8
+set_global_assignment -name TOP_LEVEL_ENTITY Grafikkort
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 14.1.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "20:01:44  FEBRUARY 14, 2015"
+set_global_assignment -name LAST_QUARTUS_VERSION 14.1.0
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (VHDL)"
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT VHDL -section_id eda_simulation
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name VERILOG_FILE SyncGenerator.v
+set_global_assignment -name BDF_FILE Grafikkort.bdf
+set_global_assignment -name QIP_FILE GrafikKlocka.qip
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "2.5 V"
+set_global_assignment -name VERILOG_FILE Testbild.v
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B0
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B3
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B4
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B5
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B6
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to B7
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G0
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G3
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G4
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G5
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G6
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to G7
+set_location_assignment PIN_115 -to B0
+set_location_assignment PIN_111 -to B1
+set_location_assignment PIN_104 -to B3
+set_location_assignment PIN_85 -to B4
+set_location_assignment PIN_83 -to B5
+set_location_assignment PIN_77 -to B6
+set_location_assignment PIN_75 -to B7
+set_location_assignment PIN_52 -to G0
+set_location_assignment PIN_54 -to G1
+set_location_assignment PIN_58 -to G2
+set_location_assignment PIN_60 -to G3
+set_location_assignment PIN_65 -to G4
+set_location_assignment PIN_67 -to G5
+set_location_assignment PIN_69 -to G6
+set_location_assignment PIN_71 -to G7
+set_location_assignment PIN_7 -to R0
+set_location_assignment PIN_11 -to R1
+set_location_assignment PIN_30 -to R2
+set_location_assignment PIN_32 -to R3
+set_location_assignment PIN_34 -to R4
+set_location_assignment PIN_39 -to R5
+set_location_assignment PIN_46 -to R6
+set_location_assignment PIN_50 -to R7
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R0
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R3
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R4
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R5
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R6
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to R7
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to sync
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
+set_location_assignment PIN_120 -to sync
+set_location_assignment PIN_106 -to B2
+set_global_assignment -name CDF_FILE Chain1.cdf
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to PLL_lock
+set_location_assignment PIN_138 -to PLL_lock
+set_location_assignment PIN_25 -to clk
+set_global_assignment -name QIP_FILE RAM_32B.qip
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A0
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A3
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A4
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A5
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A6
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A7
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A8
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A9
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A10
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A11
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A12
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A13
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A14
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A15
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A16
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A17
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_A18
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_CS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D0
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D1
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D3
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D4
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D5
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D6
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_D7
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_OE
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to RAM_WR
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Test
+set_location_assignment PIN_74 -to Test
+set_location_assignment PIN_33 -to RAM_A3
+set_location_assignment PIN_76 -to RAM_A10
+set_location_assignment PIN_105 -to RAM_A14
+set_location_assignment PIN_129 -to RAM_A16
+set_location_assignment PIN_133 -to RAM_A17
+set_location_assignment PIN_136 -to RAM_A18
+set_location_assignment PIN_10 -to RAM_A0
+set_location_assignment PIN_28 -to RAM_A1
+set_location_assignment PIN_31 -to RAM_A2
+set_location_assignment PIN_38 -to RAM_A4
+set_location_assignment PIN_42 -to RAM_CS
+set_location_assignment PIN_49 -to RAM_D0
+set_location_assignment PIN_51 -to RAM_D1
+set_location_assignment PIN_53 -to RAM_D2
+set_location_assignment PIN_55 -to RAM_D3
+set_location_assignment PIN_59 -to RAM_WR
+set_location_assignment PIN_64 -to RAM_A5
+set_location_assignment PIN_66 -to RAM_A6
+set_location_assignment PIN_68 -to RAM_A7
+set_location_assignment PIN_70 -to RAM_A8
+set_location_assignment PIN_72 -to RAM_A9
+set_location_assignment PIN_80 -to RAM_A11
+set_location_assignment PIN_84 -to RAM_A12
+set_location_assignment PIN_100 -to RAM_A13
+set_location_assignment PIN_110 -to RAM_D4
+set_location_assignment PIN_114 -to RAM_D5
+set_location_assignment PIN_119 -to RAM_D6
+set_location_assignment PIN_121 -to RAM_D7
+set_location_assignment PIN_125 -to RAM_OE
+set_location_assignment PIN_127 -to RAM_A15
+set_global_assignment -name VERILOG_FILE SPI_slave.v
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MISO
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MOSI
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to nCS
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SPI_CLK
+set_location_assignment PIN_128 -to nCS
+set_location_assignment PIN_137 -to MOSI
+set_location_assignment PIN_135 -to MISO
+set_location_assignment PIN_132 -to SPI_CLK
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FrameClk
+set_global_assignment -name VERILOG_FILE Sprite.v
+set_global_assignment -name QIP_FILE DP32Bytes.qip
+set_location_assignment PIN_124 -to FrameClk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SPI_ACTIVE
+set_location_assignment PIN_142 -to SPI_ACTIVE
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to FrameClk_LED
+set_location_assignment PIN_141 -to FrameClk_LED
+set_location_assignment PIN_1 -to Probe
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Probe
+set_location_assignment PIN_2 -to Probe2
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to Probe2
+set_global_assignment -name QIP_FILE RAM_1024B.qip
+set_global_assignment -name QIP_FILE RAM_4096B.qip
+set_global_assignment -name QIP_FILE RAM_8192_B.qip
+set_location_assignment PIN_126 -to SOUND
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to SOUND
+set_global_assignment -name QIP_FILE RAM_2048B.qip
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

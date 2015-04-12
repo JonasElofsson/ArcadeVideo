@@ -1,0 +1,28 @@
+module SyncGenerator(clk, sync, NrOfPixels, pixel, line, videoActive);
+
+input wire clk;
+output reg sync = 1;
+input wire [9:0]NrOfPixels;
+output reg[9:0]pixel = 10'b00000000;
+output reg[8:0]line = 9'b000000000;
+output reg videoActive = 0;
+
+reg[7:0]State = 8'h00;	//0 - 
+
+reg[2:0]Divider = 3'b000;
+reg TenMHz = 0;
+//We have 100MHz input... We need to divide this by 10 to get a resolution of 0.1uS
+
+always @(posedge clk)
+begin
+	if(Divider < 3'100)
+	begin
+		Divider <= Divider + 3'b001;
+		TenMHz <= TenMHz;
+	end
+	else
+	begin
+		Divider <= 3'b000;
+		TenMHz <= ~TenMHz;
+	end
+end
