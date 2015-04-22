@@ -1,5 +1,5 @@
 Analysis & Synthesis report for Grafikkort
-Fri Apr 10 21:42:52 2015
+Wed Apr 22 20:41:33 2015
 Quartus II 64-Bit Version 14.1.0 Build 186 12/03/2014 SJ Web Edition
 
 
@@ -114,15 +114,15 @@ agreement for further details.
 +---------------------------------------------------------------------------------+
 ; Analysis & Synthesis Summary                                                    ;
 +------------------------------------+--------------------------------------------+
-; Analysis & Synthesis Status        ; Successful - Fri Apr 10 21:42:52 2015      ;
+; Analysis & Synthesis Status        ; Successful - Wed Apr 22 20:41:32 2015      ;
 ; Quartus II 64-Bit Version          ; 14.1.0 Build 186 12/03/2014 SJ Web Edition ;
 ; Revision Name                      ; Grafikkort                                 ;
 ; Top-level Entity Name              ; Grafikkort                                 ;
 ; Family                             ; Cyclone IV E                               ;
-; Total logic elements               ; 3,885                                      ;
-;     Total combinational functions  ; 2,464                                      ;
-;     Dedicated logic registers      ; 2,121                                      ;
-; Total registers                    ; 2121                                       ;
+; Total logic elements               ; 6,258                                      ;
+;     Total combinational functions  ; 3,982                                      ;
+;     Dedicated logic registers      ; 3,207                                      ;
+; Total registers                    ; 3207                                       ;
 ; Total pins                         ; 68                                         ;
 ; Total virtual pins                 ; 0                                          ;
 ; Total memory bits                  ; 245,760                                    ;
@@ -266,20 +266,20 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +---------------------------------------------+------------------------------------------------------------------------------------------------+
 ; Resource                                    ; Usage                                                                                          ;
 +---------------------------------------------+------------------------------------------------------------------------------------------------+
-; Estimated Total logic elements              ; 3,885                                                                                          ;
+; Estimated Total logic elements              ; 6,258                                                                                          ;
 ;                                             ;                                                                                                ;
-; Total combinational functions               ; 2464                                                                                           ;
+; Total combinational functions               ; 3982                                                                                           ;
 ; Logic element usage by number of LUT inputs ;                                                                                                ;
-;     -- 4 input functions                    ; 1113                                                                                           ;
-;     -- 3 input functions                    ; 816                                                                                            ;
-;     -- <=2 input functions                  ; 535                                                                                            ;
+;     -- 4 input functions                    ; 1238                                                                                           ;
+;     -- 3 input functions                    ; 1940                                                                                           ;
+;     -- <=2 input functions                  ; 804                                                                                            ;
 ;                                             ;                                                                                                ;
 ; Logic elements by mode                      ;                                                                                                ;
-;     -- normal mode                          ; 1850                                                                                           ;
-;     -- arithmetic mode                      ; 614                                                                                            ;
+;     -- normal mode                          ; 2441                                                                                           ;
+;     -- arithmetic mode                      ; 1541                                                                                           ;
 ;                                             ;                                                                                                ;
-; Total registers                             ; 2121                                                                                           ;
-;     -- Dedicated logic registers            ; 2121                                                                                           ;
+; Total registers                             ; 3207                                                                                           ;
+;     -- Dedicated logic registers            ; 3207                                                                                           ;
 ;     -- I/O registers                        ; 0                                                                                              ;
 ;                                             ;                                                                                                ;
 ; I/O pins                                    ; 68                                                                                             ;
@@ -291,9 +291,9 @@ Parallel compilation was disabled, but you have multiple processors available. E
 ;     -- PLLs                                 ; 1                                                                                              ;
 ;                                             ;                                                                                                ;
 ; Maximum fan-out node                        ; GrafikKlocka:inst3|altpll:altpll_component|GrafikKlocka_altpll:auto_generated|wire_pll1_clk[0] ;
-; Maximum fan-out                             ; 2355                                                                                           ;
-; Total fan-out                               ; 19539                                                                                          ;
-; Average fan-out                             ; 3.94                                                                                           ;
+; Maximum fan-out                             ; 3441                                                                                           ;
+; Total fan-out                               ; 26978                                                                                          ;
+; Average fan-out                             ; 3.57                                                                                           ;
 +---------------------------------------------+------------------------------------------------------------------------------------------------+
 
 
@@ -302,124 +302,124 @@ Parallel compilation was disabled, but you have multiple processors available. E
 +-------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------------------------------------------------------+--------------+
 ; Compilation Hierarchy Node                      ; LC Combinationals ; LC Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                                                                        ; Library Name ;
 +-------------------------------------------------+-------------------+--------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------------------------------------------------------+--------------+
-; |Grafikkort                                     ; 2464 (0)          ; 2121 (0)     ; 245760      ; 0            ; 0       ; 0         ; 68   ; 0            ; |Grafikkort                                                                                                                ; work         ;
+; |Grafikkort                                     ; 3982 (0)          ; 3207 (0)     ; 245760      ; 0            ; 0       ; 0         ; 68   ; 0            ; |Grafikkort                                                                                                                ; work         ;
 ;    |GrafikKlocka:inst3|                         ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|GrafikKlocka:inst3                                                                                             ; work         ;
 ;       |altpll:altpll_component|                 ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|GrafikKlocka:inst3|altpll:altpll_component                                                                     ; work         ;
 ;          |GrafikKlocka_altpll:auto_generated|   ; 0 (0)             ; 0 (0)        ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|GrafikKlocka:inst3|altpll:altpll_component|GrafikKlocka_altpll:auto_generated                                  ; work         ;
-;    |SPI_slave:SPI_interface|                    ; 162 (162)         ; 110 (110)    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|SPI_slave:SPI_interface                                                                                        ; work         ;
-;    |SyncGenerator:inst|                         ; 162 (162)         ; 63 (63)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|SyncGenerator:inst                                                                                             ; work         ;
-;    |TestScreen:inst5|                           ; 2140 (1272)       ; 1948 (652)   ; 245760      ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5                                                                                               ; work         ;
+;    |SPI_slave:SPI_interface|                    ; 189 (189)         ; 121 (121)    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|SPI_slave:SPI_interface                                                                                        ; work         ;
+;    |SyncGenerator:inst|                         ; 161 (161)         ; 63 (63)      ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|SyncGenerator:inst                                                                                             ; work         ;
+;    |TestScreen:inst5|                           ; 3632 (1462)       ; 3023 (755)   ; 245760      ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5                                                                                               ; work         ;
 ;       |RAM_1024B:RAM|                           ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|RAM_1024B:RAM                                                                                 ; work         ;
 ;          |altsyncram:altsyncram_component|      ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|RAM_1024B:RAM|altsyncram:altsyncram_component                                                 ; work         ;
 ;             |altsyncram_4ln1:auto_generated|    ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated                  ; work         ;
 ;       |RAM_2048B:SoundRAM|                      ; 0 (0)             ; 0 (0)        ; 16384       ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|RAM_2048B:SoundRAM                                                                            ; work         ;
 ;          |altsyncram:altsyncram_component|      ; 0 (0)             ; 0 (0)        ; 16384       ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|RAM_2048B:SoundRAM|altsyncram:altsyncram_component                                            ; work         ;
 ;             |altsyncram_kln1:auto_generated|    ; 0 (0)             ; 0 (0)        ; 16384       ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|RAM_2048B:SoundRAM|altsyncram:altsyncram_component|altsyncram_kln1:auto_generated             ; work         ;
-;       |Sprite:Sprite_0|                         ; 35 (35)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_0                                                                               ; work         ;
+;       |Sprite:Sprite_0|                         ; 89 (89)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_0                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_0|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_0|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_0|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_10|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_10                                                                              ; work         ;
+;       |Sprite:Sprite_10|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_10                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_10|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_10|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_10|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_11|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_11                                                                              ; work         ;
+;       |Sprite:Sprite_11|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_11                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_11|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_11|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_11|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_12|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_12                                                                              ; work         ;
+;       |Sprite:Sprite_12|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_12                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_12|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_12|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_12|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_13|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_13                                                                              ; work         ;
+;       |Sprite:Sprite_13|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_13                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_13|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_13|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_13|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_14|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_14                                                                              ; work         ;
+;       |Sprite:Sprite_14|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_14                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_14|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_14|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_14|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_15|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_15                                                                              ; work         ;
+;       |Sprite:Sprite_15|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_15                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_15|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_15|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_15|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_16|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_16                                                                              ; work         ;
+;       |Sprite:Sprite_16|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_16                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_16|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_16|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_16|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_17|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_17                                                                              ; work         ;
+;       |Sprite:Sprite_17|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_17                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_17|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_17|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_17|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_18|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_18                                                                              ; work         ;
+;       |Sprite:Sprite_18|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_18                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_18|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_18|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_18|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_19|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_19                                                                              ; work         ;
+;       |Sprite:Sprite_19|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_19                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_19|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_19|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_19|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_1|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_1                                                                               ; work         ;
+;       |Sprite:Sprite_1|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_1                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_1|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_1|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_1|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_20|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_20                                                                              ; work         ;
+;       |Sprite:Sprite_20|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_20                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_20|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_20|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_20|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_21|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_21                                                                              ; work         ;
+;       |Sprite:Sprite_21|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_21                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_21|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_21|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_21|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_22|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_22                                                                              ; work         ;
+;       |Sprite:Sprite_22|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_22                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_22|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_22|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_22|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_23|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_23                                                                              ; work         ;
+;       |Sprite:Sprite_23|                        ; 81 (81)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_23                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_23|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_23|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_23|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_24|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_24                                                                              ; work         ;
+;       |Sprite:Sprite_24|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_24                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_24|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_24|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_24|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_25|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_25                                                                              ; work         ;
+;       |Sprite:Sprite_25|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_25                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_25|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_25|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_25|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_26|                        ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_26                                                                              ; work         ;
+;       |Sprite:Sprite_26|                        ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_26                                                                              ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_26|RAM_1024B:RAM                                                                ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_26|RAM_1024B:RAM|altsyncram:altsyncram_component                                ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_26|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated ; work         ;
-;       |Sprite:Sprite_2|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_2                                                                               ; work         ;
+;       |Sprite:Sprite_2|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_2                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_2|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_2|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_2|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_3|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_3                                                                               ; work         ;
+;       |Sprite:Sprite_3|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_3                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_3|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_3|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_3|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_4|                         ; 33 (33)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_4                                                                               ; work         ;
+;       |Sprite:Sprite_4|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_4                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_4|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_4|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_4|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_5|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_5                                                                               ; work         ;
+;       |Sprite:Sprite_5|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_5                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_5|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_5|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_5|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_6|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_6                                                                               ; work         ;
+;       |Sprite:Sprite_6|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_6                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_6|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_6|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_6|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_7|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_7                                                                               ; work         ;
+;       |Sprite:Sprite_7|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_7                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_7|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_7|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_7|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_8|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_8                                                                               ; work         ;
+;       |Sprite:Sprite_8|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_8                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_8|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_8|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_8|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
-;       |Sprite:Sprite_9|                         ; 32 (32)           ; 48 (48)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_9                                                                               ; work         ;
+;       |Sprite:Sprite_9|                         ; 80 (80)           ; 84 (84)      ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_9                                                                               ; work         ;
 ;          |RAM_1024B:RAM|                        ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_9|RAM_1024B:RAM                                                                 ; work         ;
 ;             |altsyncram:altsyncram_component|   ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_9|RAM_1024B:RAM|altsyncram:altsyncram_component                                 ; work         ;
 ;                |altsyncram_4ln1:auto_generated| ; 0 (0)             ; 0 (0)        ; 8192        ; 0            ; 0       ; 0         ; 0    ; 0            ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_9|RAM_1024B:RAM|altsyncram:altsyncram_component|altsyncram_4ln1:auto_generated  ; work         ;
@@ -637,117 +637,212 @@ Encoding Type:  One-Hot
 +----------------------------------------------+-------+
 ; Statistic                                    ; Value ;
 +----------------------------------------------+-------+
-; Total registers                              ; 2121  ;
+; Total registers                              ; 3207  ;
 ; Number of registers using Synchronous Clear  ; 102   ;
 ; Number of registers using Synchronous Load   ; 61    ;
 ; Number of registers using Asynchronous Clear ; 0     ;
 ; Number of registers using Asynchronous Load  ; 0     ;
-; Number of registers using Clock Enable       ; 1636  ;
+; Number of registers using Clock Enable       ; 2667  ;
 ; Number of registers using Preset             ; 0     ;
 +----------------------------------------------+-------+
 
 
-+---------------------------------------------------+
-; Inverted Register Statistics                      ;
-+-----------------------------------------+---------+
-; Inverted Register                       ; Fan out ;
-+-----------------------------------------+---------+
-; SyncGenerator:inst|sync                 ; 4       ;
-; TestScreen:inst5|RAM_WR                 ; 2       ;
-; TestScreen:inst5|ShowTestImage          ; 4       ;
-; TestScreen:inst5|SpritePixelCounter[0]  ; 5       ;
-; TestScreen:inst5|L1_ACTIVE              ; 4       ;
-; TestScreen:inst5|SpritePixelCounter[1]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[2]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[3]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[4]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[5]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[6]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[7]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[8]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[9]  ; 5       ;
-; TestScreen:inst5|SpritePixelCounter[12] ; 74      ;
-; TestScreen:inst5|SpritePixelCounter[13] ; 76      ;
-; TestScreen:inst5|SpritePixelCounter[10] ; 83      ;
-; TestScreen:inst5|SpritePixelCounter[11] ; 59      ;
-; TestScreen:inst5|SpritePixelCounter[14] ; 27      ;
-; TestScreen:inst5|L2_ACTIVE              ; 3       ;
-; TestScreen:inst5|RAM_D_dir              ; 9       ;
-; TestScreen:inst5|L3_ACTIVE              ; 2       ;
-; Total number of inverted registers = 22 ;         ;
-+-----------------------------------------+---------+
++-----------------------------------------------------+
+; Inverted Register Statistics                        ;
++-------------------------------------------+---------+
+; Inverted Register                         ; Fan out ;
++-------------------------------------------+---------+
+; SyncGenerator:inst|sync                   ; 4       ;
+; TestScreen:inst5|RAM_WR                   ; 2       ;
+; TestScreen:inst5|ShowTestImage            ; 4       ;
+; TestScreen:inst5|SpritePixelCounter[0]    ; 5       ;
+; TestScreen:inst5|L1_ACTIVE                ; 2       ;
+; TestScreen:inst5|L1_X_BOTTOMRIGHT[8]      ; 2       ;
+; TestScreen:inst5|L1_X_BOTTOMRIGHT[6]      ; 2       ;
+; TestScreen:inst5|L1_Y_BOTTOMRIGHT[7]      ; 1       ;
+; TestScreen:inst5|L1_Y_BOTTOMRIGHT[6]      ; 1       ;
+; TestScreen:inst5|L1_Y_BOTTOMRIGHT[5]      ; 1       ;
+; TestScreen:inst5|L1_Y_BOTTOMRIGHT[4]      ; 1       ;
+; TestScreen:inst5|SpritePixelCounter[1]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[2]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[3]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[4]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[5]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[6]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[7]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[8]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[9]    ; 5       ;
+; TestScreen:inst5|SpritePixelCounter[12]   ; 74      ;
+; TestScreen:inst5|SpritePixelCounter[13]   ; 76      ;
+; TestScreen:inst5|SpritePixelCounter[10]   ; 83      ;
+; TestScreen:inst5|SpritePixelCounter[11]   ; 59      ;
+; TestScreen:inst5|SpritePixelCounter[14]   ; 28      ;
+; TestScreen:inst5|L2_Y_BOTTOMRIGHT[7]      ; 1       ;
+; TestScreen:inst5|L2_Y_BOTTOMRIGHT[6]      ; 1       ;
+; TestScreen:inst5|L2_Y_BOTTOMRIGHT[5]      ; 1       ;
+; TestScreen:inst5|L2_Y_BOTTOMRIGHT[4]      ; 1       ;
+; TestScreen:inst5|L2_ACTIVE                ; 1       ;
+; TestScreen:inst5|L2_X_BOTTOMRIGHT[8]      ; 2       ;
+; TestScreen:inst5|L2_X_BOTTOMRIGHT[6]      ; 2       ;
+; TestScreen:inst5|RAM_D_dir                ; 9       ;
+; TestScreen:inst5|Sprite:Sprite_26|Wx[8]   ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_26|Wx[6]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_26|Wy[7]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_26|Wy[6]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_26|Wy[5]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_26|Wy[4]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_7|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_7|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_7|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_7|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_7|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_7|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_2|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_2|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_2|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_2|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_2|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_2|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_1|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_1|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_1|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_1|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_1|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_1|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_0|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_0|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_0|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_0|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_0|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_0|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_5|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_5|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_5|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_5|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_5|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_5|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_8|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_8|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_8|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_8|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_8|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_8|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_6|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_6|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_6|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_6|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_6|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_6|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_4|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_4|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_4|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_4|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_4|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_4|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_3|Wx[8]    ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_3|Wx[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_3|Wy[7]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_3|Wy[6]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_3|Wy[5]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_3|Wy[4]    ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_11|Wx[8]   ; 2       ;
+; TestScreen:inst5|Sprite:Sprite_11|Wx[6]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_11|Wy[7]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_11|Wy[6]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_11|Wy[5]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_11|Wy[4]   ; 1       ;
+; TestScreen:inst5|Sprite:Sprite_10|Wx[8]   ; 2       ;
+; Total number of inverted registers = 202* ;         ;
++-------------------------------------------+---------+
+* Table truncated at 100 items. To change the number of inverted registers reported, set the "Number of Inverted Registers Reported" option under Assignments->Settings->Analysis and Synthesis Settings->More Settings
 
 
-+------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                         ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------+
-; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                               ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------+
-; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |Grafikkort|TestScreen:inst5|RGB_NEEDS_DATA[2]           ;
-; 3:1                ; 13 bits   ; 26 LEs        ; 13 LEs               ; 13 LEs                 ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|ByteCounter[7]       ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |Grafikkort|TestScreen:inst5|GeneratedPixel[7]           ;
-; 3:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteWriteAddress[4]       ;
-; 4:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|BitCounter[3]        ;
-; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|Wrap[7]              ;
-; 4:1                ; 27 bits   ; 54 LEs        ; 27 LEs               ; 27 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|PixelWrite[4]               ;
-; 4:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|WrapCounter[6]       ;
-; 16:1               ; 27 bits   ; 270 LEs       ; 27 LEs               ; 243 LEs                ; Yes        ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_4|update_flag ;
-; 5:1                ; 9 bits    ; 27 LEs        ; 9 LEs                ; 18 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|line[2]                   ;
-; 6:1                ; 14 bits   ; 56 LEs        ; 14 LEs               ; 42 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|pixel[6]                  ;
-; 6:1                ; 6 bits    ; 24 LEs        ; 12 LEs               ; 12 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|PixelKeeper[11]           ;
-; 5:1                ; 8 bits    ; 24 LEs        ; 16 LEs               ; 8 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|lADR[9]              ;
-; 5:1                ; 8 bits    ; 24 LEs        ; 16 LEs               ; 8 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|lADR[4]              ;
-; 5:1                ; 4 bits    ; 12 LEs        ; 8 LEs                ; 4 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|lADR[18]             ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|B[1]                        ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|BG_COLOR[2]                 ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_Y_OFFSET[0]              ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_X_OFFSET[1]              ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_Y_OFFSET[1]              ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_X_OFFSET[7]              ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_Y_OFFSET[0]              ;
-; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_X_OFFSET[7]              ;
-; 7:1                ; 8 bits    ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|G[3]                        ;
-; 8:1                ; 12 bits   ; 60 LEs        ; 0 LEs                ; 60 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteConfigAdr[3]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[26][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[25][1]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[24][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[23][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[22][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[21][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[20][1]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[19][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[18][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[17][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[16][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[15][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[14][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[13][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[12][0]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[11][1]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[10][1]          ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[9][1]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[8][0]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[7][1]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[6][0]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[5][0]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[4][0]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[3][0]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[2][0]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[1][1]           ;
-; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[0][0]           ;
-; 8:1                ; 8 bits    ; 40 LEs        ; 16 LEs               ; 24 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|R[0]                        ;
-; 8:1                ; 8 bits    ; 40 LEs        ; 16 LEs               ; 24 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|Bufferedpixel[6]            ;
-; 11:1               ; 17 bits   ; 119 LEs       ; 17 LEs               ; 102 LEs                ; Yes        ; |Grafikkort|SyncGenerator:inst|Counter[6]                ;
-; 14:1               ; 17 bits   ; 153 LEs       ; 34 LEs               ; 119 LEs                ; Yes        ; |Grafikkort|TestScreen:inst5|RAM_A[11]                   ;
-; 15:1               ; 10 bits   ; 100 LEs       ; 10 LEs               ; 90 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|CycleCounter[2]           ;
-; 3:1                ; 15 bits   ; 30 LEs        ; 15 LEs               ; 15 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpritePixelCounter[6]       ;
-; 4:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |Grafikkort|TestScreen:inst5|RAM_D_out[7]                ;
-; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|ShowTestImage               ;
-; 6:1                ; 27 bits   ; 108 LEs       ; 27 LEs               ; 81 LEs                 ; No         ; |Grafikkort|TestScreen:inst5|SpriteConfigWR              ;
-; 6:1                ; 17 bits   ; 68 LEs        ; 51 LEs               ; 17 LEs                 ; No         ; |Grafikkort|TestScreen:inst5|Add9                        ;
-; 8:1                ; 10 bits   ; 50 LEs        ; 10 LEs               ; 40 LEs                 ; No         ; |Grafikkort|TestScreen:inst5|State                       ;
-; 9:1                ; 3 bits    ; 18 LEs        ; 15 LEs               ; 3 LEs                  ; No         ; |Grafikkort|TestScreen:inst5|State                       ;
-+--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                          ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
+; 3:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |Grafikkort|TestScreen:inst5|RGB_NEEDS_DATA[3]            ;
+; 3:1                ; 13 bits   ; 26 LEs        ; 13 LEs               ; 13 LEs                 ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|ByteCounter[9]        ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |Grafikkort|TestScreen:inst5|GeneratedPixel[7]            ;
+; 3:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteWriteAddress[1]        ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 4 LEs                ; 4 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|BitCounter[2]         ;
+; 3:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|Wrap[3]               ;
+; 4:1                ; 27 bits   ; 54 LEs        ; 27 LEs               ; 27 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|PixelWrite[20]               ;
+; 4:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|WrapCounter[9]        ;
+; 4:1                ; 10 bits   ; 20 LEs        ; 10 LEs               ; 10 LEs                 ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|HighRAMBits[9]        ;
+; 16:1               ; 27 bits   ; 270 LEs       ; 27 LEs               ; 243 LEs                ; Yes        ; |Grafikkort|TestScreen:inst5|Sprite:Sprite_23|update_flag ;
+; 5:1                ; 9 bits    ; 27 LEs        ; 9 LEs                ; 18 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|line[8]                    ;
+; 6:1                ; 14 bits   ; 56 LEs        ; 14 LEs               ; 42 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|pixel[3]                   ;
+; 6:1                ; 6 bits    ; 24 LEs        ; 12 LEs               ; 12 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|PixelKeeper[14]            ;
+; 5:1                ; 8 bits    ; 24 LEs        ; 16 LEs               ; 8 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|lADR[12]              ;
+; 5:1                ; 8 bits    ; 24 LEs        ; 16 LEs               ; 8 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|lADR[1]               ;
+; 5:1                ; 4 bits    ; 12 LEs        ; 8 LEs                ; 4 LEs                  ; Yes        ; |Grafikkort|SPI_slave:SPI_interface|lADR[18]              ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|B[7]                         ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_Y_BOTTOMRIGHT[1]          ;
+; 6:1                ; 7 bits    ; 28 LEs        ; 0 LEs                ; 28 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_X_BOTTOMRIGHT[0]          ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_Y_TOPLEFT[3]              ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_X_TOPLEFT[2]              ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_Y_BOTTOMRIGHT[2]          ;
+; 6:1                ; 7 bits    ; 28 LEs        ; 0 LEs                ; 28 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_X_BOTTOMRIGHT[3]          ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_Y_TOPLEFT[2]              ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_X_TOPLEFT[0]              ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_Y_BOTTOMRIGHT[0]          ;
+; 6:1                ; 7 bits    ; 28 LEs        ; 0 LEs                ; 28 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_X_BOTTOMRIGHT[4]          ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_Y_TOPLEFT[4]              ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_X_TOPLEFT[0]              ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|BG_COLOR[0]                  ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_Y_OFFSET[6]               ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_X_OFFSET[6]               ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_Y_OFFSET[1]               ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_X_OFFSET[4]               ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_Y_OFFSET[1]               ;
+; 6:1                ; 8 bits    ; 32 LEs        ; 0 LEs                ; 32 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_X_OFFSET[4]               ;
+; 7:1                ; 8 bits    ; 32 LEs        ; 16 LEs               ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|G[0]                         ;
+; 8:1                ; 12 bits   ; 60 LEs        ; 0 LEs                ; 60 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteConfigData[7]          ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[26][1]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[25][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[24][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[23][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[22][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[21][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[20][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[19][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[18][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[17][1]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[16][1]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[15][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[14][1]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[13][1]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[12][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[11][1]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[10][0]           ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[9][1]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[8][1]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[7][1]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[6][1]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[5][0]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[4][1]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[3][0]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[2][0]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[1][1]            ;
+; 9:1                ; 2 bits    ; 12 LEs        ; 0 LEs                ; 12 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpriteLayer[0][0]            ;
+; 8:1                ; 8 bits    ; 40 LEs        ; 16 LEs               ; 24 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|R[3]                         ;
+; 8:1                ; 8 bits    ; 40 LEs        ; 16 LEs               ; 24 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|Bufferedpixel[1]             ;
+; 11:1               ; 17 bits   ; 119 LEs       ; 17 LEs               ; 102 LEs                ; Yes        ; |Grafikkort|SyncGenerator:inst|Counter[15]                ;
+; 14:1               ; 17 bits   ; 153 LEs       ; 34 LEs               ; 119 LEs                ; Yes        ; |Grafikkort|TestScreen:inst5|RAM_A[11]                    ;
+; 15:1               ; 10 bits   ; 100 LEs       ; 10 LEs               ; 90 LEs                 ; Yes        ; |Grafikkort|SyncGenerator:inst|CycleCounter[5]            ;
+; 3:1                ; 15 bits   ; 30 LEs        ; 15 LEs               ; 15 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|SpritePixelCounter[14]       ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 8 LEs                ; 8 LEs                  ; Yes        ; |Grafikkort|TestScreen:inst5|RAM_D_out[4]                 ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L3_Y_BOTTOMRIGHT[4]          ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L2_Y_BOTTOMRIGHT[7]          ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|L1_Y_BOTTOMRIGHT[7]          ;
+; 6:1                ; 4 bits    ; 16 LEs        ; 0 LEs                ; 16 LEs                 ; Yes        ; |Grafikkort|TestScreen:inst5|ShowTestImage                ;
+; 6:1                ; 27 bits   ; 108 LEs       ; 27 LEs               ; 81 LEs                 ; No         ; |Grafikkort|TestScreen:inst5|SpriteConfigWR               ;
+; 6:1                ; 17 bits   ; 68 LEs        ; 51 LEs               ; 17 LEs                 ; No         ; |Grafikkort|TestScreen:inst5|Add9                         ;
+; 8:1                ; 10 bits   ; 50 LEs        ; 10 LEs               ; 40 LEs                 ; No         ; |Grafikkort|TestScreen:inst5|State                        ;
+; 9:1                ; 3 bits    ; 18 LEs        ; 15 LEs               ; 3 LEs                  ; No         ; |Grafikkort|TestScreen:inst5|State                        ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+-----------------------------------------------------------+
 
 
 +--------------------------------------------------------------------------------------------------------------------------------------+
@@ -3505,29 +3600,29 @@ Note: In order to hide this table in the UI and the text report file, please set
 ; Type                  ; Count                       ;
 +-----------------------+-----------------------------+
 ; boundary_port         ; 68                          ;
-; cycloneiii_ff         ; 2121                        ;
-;     ENA               ; 1535                        ;
+; cycloneiii_ff         ; 3207                        ;
+;     ENA               ; 2566                        ;
 ;     ENA SCLR          ; 40                          ;
 ;     ENA SCLR SLD      ; 44                          ;
 ;     ENA SLD           ; 17                          ;
 ;     SCLR              ; 18                          ;
-;     plain             ; 467                         ;
+;     plain             ; 522                         ;
 ; cycloneiii_io_obuf    ; 8                           ;
-; cycloneiii_lcell_comb ; 2468                        ;
-;     arith             ; 614                         ;
+; cycloneiii_lcell_comb ; 3986                        ;
+;     arith             ; 1541                        ;
 ;         2 data inputs ; 160                         ;
-;         3 data inputs ; 454                         ;
-;     normal            ; 1854                        ;
+;         3 data inputs ; 1381                        ;
+;     normal            ; 2445                        ;
 ;         0 data inputs ; 3                           ;
-;         1 data inputs ; 32                          ;
-;         2 data inputs ; 344                         ;
-;         3 data inputs ; 362                         ;
-;         4 data inputs ; 1113                        ;
+;         1 data inputs ; 206                         ;
+;         2 data inputs ; 439                         ;
+;         3 data inputs ; 559                         ;
+;         4 data inputs ; 1238                        ;
 ; cycloneiii_pll        ; 1                           ;
 ; cycloneiii_ram_block  ; 232                         ;
 ;                       ;                             ;
 ; Max LUT depth         ; 12.00                       ;
-; Average LUT depth     ; 3.59                        ;
+; Average LUT depth     ; 3.71                        ;
 +-----------------------+-----------------------------+
 
 
@@ -3536,7 +3631,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 +----------------+--------------+
 ; Partition Name ; Elapsed Time ;
 +----------------+--------------+
-; Top            ; 00:00:09     ;
+; Top            ; 00:00:12     ;
 +----------------+--------------+
 
 
@@ -3546,7 +3641,7 @@ Note: In order to hide this table in the UI and the text report file, please set
 Info: *******************************************************************
 Info: Running Quartus II 64-Bit Analysis & Synthesis
     Info: Version 14.1.0 Build 186 12/03/2014 SJ Web Edition
-    Info: Processing started: Fri Apr 10 21:42:22 2015
+    Info: Processing started: Wed Apr 22 20:40:59 2015
 Info: Command: quartus_map --read_settings_files=on --write_settings_files=off Grafikkort -c Grafikkort
 Warning (20028): Parallel compilation is not licensed and has been disabled
 Info (12021): Found 2 design units, including 2 entities, in source file syncgenerator.v
@@ -3638,32 +3733,32 @@ Warning (275080): Converted elements in bus name "RAM_D" using legacy naming rul
     Warning (275081): Converted element name(s) from "RAM_D[6]" to "RAM_D6"
     Warning (275081): Converted element name(s) from "RAM_D[7]" to "RAM_D7"
 Info (12128): Elaborating entity "TestScreen" for hierarchy "TestScreen:inst5"
-Warning (10036): Verilog HDL or VHDL warning at Testbild.v(66): object "PixelWantedAddress_E" assigned a value but never read
-Warning (10036): Verilog HDL or VHDL warning at Testbild.v(75): object "SpritePixelCounter_2" assigned a value but never read
-Warning (10230): Verilog HDL assignment warning at Testbild.v(76): truncated value with size 32 to match size of target (15)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(77): truncated value with size 32 to match size of target (15)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(316): truncated value with size 32 to match size of target (8)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(319): truncated value with size 32 to match size of target (11)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(324): truncated value with size 32 to match size of target (8)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(336): truncated value with size 32 to match size of target (11)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(426): truncated value with size 32 to match size of target (8)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(436): truncated value with size 32 to match size of target (8)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(446): truncated value with size 32 to match size of target (8)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(495): truncated value with size 32 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(633): truncated value with size 32 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(686): truncated value with size 32 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(799): truncated value with size 20 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(801): truncated value with size 32 to match size of target (15)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(810): truncated value with size 20 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(812): truncated value with size 32 to match size of target (15)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(820): truncated value with size 20 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(822): truncated value with size 32 to match size of target (15)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(944): truncated value with size 20 to match size of target (19)
-Warning (10230): Verilog HDL assignment warning at Testbild.v(945): truncated value with size 32 to match size of target (15)
-Warning (10030): Net "GotPixel[28..27]" at Testbild.v(69) has no driver or initial value, using a default initial value '0'
+Warning (10036): Verilog HDL or VHDL warning at Testbild.v(82): object "PixelWantedAddress_E" assigned a value but never read
+Warning (10036): Verilog HDL or VHDL warning at Testbild.v(91): object "SpritePixelCounter_2" assigned a value but never read
+Warning (10230): Verilog HDL assignment warning at Testbild.v(92): truncated value with size 32 to match size of target (15)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(93): truncated value with size 32 to match size of target (15)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(334): truncated value with size 32 to match size of target (8)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(337): truncated value with size 32 to match size of target (11)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(342): truncated value with size 32 to match size of target (8)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(354): truncated value with size 32 to match size of target (11)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(444): truncated value with size 32 to match size of target (8)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(454): truncated value with size 32 to match size of target (8)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(464): truncated value with size 32 to match size of target (8)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(513): truncated value with size 32 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(690): truncated value with size 32 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(743): truncated value with size 32 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(856): truncated value with size 20 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(858): truncated value with size 32 to match size of target (15)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(867): truncated value with size 20 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(869): truncated value with size 32 to match size of target (15)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(877): truncated value with size 20 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(879): truncated value with size 32 to match size of target (15)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(1045): truncated value with size 20 to match size of target (19)
+Warning (10230): Verilog HDL assignment warning at Testbild.v(1046): truncated value with size 32 to match size of target (15)
+Warning (10030): Net "GotPixel[28..27]" at Testbild.v(85) has no driver or initial value, using a default initial value '0'
 Info (12128): Elaborating entity "Sprite" for hierarchy "TestScreen:inst5|Sprite:Sprite_0"
-Warning (10036): Verilog HDL or VHDL warning at Sprite.v(42): object "SpritePixel_p" assigned a value but never read
-Warning (10230): Verilog HDL assignment warning at Sprite.v(43): truncated value with size 32 to match size of target (9)
+Warning (10036): Verilog HDL or VHDL warning at Sprite.v(47): object "SpritePixel_p" assigned a value but never read
+Warning (10230): Verilog HDL assignment warning at Sprite.v(48): truncated value with size 32 to match size of target (9)
 Info (12128): Elaborating entity "RAM_1024B" for hierarchy "TestScreen:inst5|Sprite:Sprite_0|RAM_1024B:RAM"
 Info (12128): Elaborating entity "altsyncram" for hierarchy "TestScreen:inst5|Sprite:Sprite_0|RAM_1024B:RAM|altsyncram:altsyncram_component"
 Info (12130): Elaborated megafunction instantiation "TestScreen:inst5|Sprite:Sprite_0|RAM_1024B:RAM|altsyncram:altsyncram_component"
@@ -3788,21 +3883,22 @@ Warning (10230): Verilog HDL assignment warning at SyncGenerator.v(121): truncat
 Info (12128): Elaborating entity "SPI_slave" for hierarchy "SPI_slave:SPI_interface"
 Warning (10036): Verilog HDL or VHDL warning at SPI_slave.v(23): object "SSEL_endmessage" assigned a value but never read
 Warning (10036): Verilog HDL or VHDL warning at SPI_slave.v(29): object "lDATA" assigned a value but never read
-Warning (10230): Verilog HDL assignment warning at SPI_slave.v(45): truncated value with size 5 to match size of target (4)
-Warning (10230): Verilog HDL assignment warning at SPI_slave.v(86): truncated value with size 32 to match size of target (20)
-Warning (10230): Verilog HDL assignment warning at SPI_slave.v(87): truncated value with size 32 to match size of target (10)
-Warning (10230): Verilog HDL assignment warning at SPI_slave.v(91): truncated value with size 32 to match size of target (20)
+Warning (10230): Verilog HDL assignment warning at SPI_slave.v(36): truncated value with size 32 to match size of target (20)
+Warning (10230): Verilog HDL assignment warning at SPI_slave.v(49): truncated value with size 5 to match size of target (4)
+Warning (10230): Verilog HDL assignment warning at SPI_slave.v(96): truncated value with size 32 to match size of target (20)
+Warning (10230): Verilog HDL assignment warning at SPI_slave.v(97): truncated value with size 32 to match size of target (10)
+Warning (10230): Verilog HDL assignment warning at SPI_slave.v(101): truncated value with size 32 to match size of target (20)
 Info (276014): Found 1 instances of uninferred RAM logic
     Info (276007): RAM logic "TestScreen:inst5|SpriteShape" is uninferred due to asynchronous read logic
 Warning (13046): Tri-state node(s) do not directly drive top-level pin(s)
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[0]" to the node "TestScreen:inst5|Selector271" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[1]" to the node "TestScreen:inst5|Selector270" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[2]" to the node "TestScreen:inst5|Selector269" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[3]" to the node "TestScreen:inst5|Selector268" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[4]" to the node "TestScreen:inst5|Selector267" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[5]" to the node "TestScreen:inst5|Selector266" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[6]" to the node "TestScreen:inst5|Selector265" into an OR gate
-    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[7]" to the node "TestScreen:inst5|Selector264" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[0]" to the node "TestScreen:inst5|Selector373" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[1]" to the node "TestScreen:inst5|Selector372" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[2]" to the node "TestScreen:inst5|Selector371" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[3]" to the node "TestScreen:inst5|Selector370" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[4]" to the node "TestScreen:inst5|Selector369" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[5]" to the node "TestScreen:inst5|Selector368" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[6]" to the node "TestScreen:inst5|Selector367" into an OR gate
+    Warning (13047): Converted the fan-out from the tri-state buffer "TestScreen:inst5|Sprite:Sprite_0|PIXEL_OUT[7]" to the node "TestScreen:inst5|Selector366" into an OR gate
 Warning (13024): Output pins are stuck at VCC or GND
     Warning (13410): Pin "RAM_CS" is stuck at GND
 Info (286030): Timing-Driven Synthesis is running
@@ -3810,18 +3906,18 @@ Info (17049): 20 registers lost all their fanouts during netlist optimizations.
 Info (144001): Generated suppressed messages file Z:/home/jonas/FPGA/Grafik/output_files/Grafikkort.map.smsg
 Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
     Info (16011): Adding 1 node(s), including 0 DDIO, 1 PLL, 0 transceiver and 0 LCELL
-Info (21057): Implemented 4190 device resources after synthesis - the final resource count might be different
+Info (21057): Implemented 6562 device resources after synthesis - the final resource count might be different
     Info (21058): Implemented 5 input pins
     Info (21059): Implemented 55 output pins
     Info (21060): Implemented 8 bidirectional pins
-    Info (21061): Implemented 3889 logic cells
+    Info (21061): Implemented 6261 logic cells
     Info (21064): Implemented 232 RAM segments
     Info (21065): Implemented 1 PLLs
-Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 110 warnings
-    Info: Peak virtual memory: 663 megabytes
-    Info: Processing ended: Fri Apr 10 21:42:52 2015
-    Info: Elapsed time: 00:00:30
-    Info: Total CPU time (on all processors): 00:00:47
+Info: Quartus II 64-Bit Analysis & Synthesis was successful. 0 errors, 111 warnings
+    Info: Peak virtual memory: 669 megabytes
+    Info: Processing ended: Wed Apr 22 20:41:33 2015
+    Info: Elapsed time: 00:00:34
+    Info: Total CPU time (on all processors): 00:00:49
 
 
 +------------------------------------------+

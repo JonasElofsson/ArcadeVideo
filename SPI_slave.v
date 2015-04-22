@@ -30,6 +30,10 @@ reg [7:0]lDATA = 8'h00;
 reg [8:0]Wrap = 9'b000000000;
 reg [9:0]WrapCounter = 10'b0000000000;
 reg [7:0]recData = 8'h00;
+reg DontWriteZeros = 1'b0;
+reg [9:0]HighRAMBits = 10'd0;
+
+wire [19:0]addr = lADR + (512 - Wrap) + 1;
 
 always @(posedge clk)
 begin
@@ -76,9 +80,15 @@ begin
 			12'h001:
 				lADR[15:8] <= recData;
 			12'h002:
+			begin
 				lADR[7:0] <= recData;
+			end
 			12'h003:
+			begin
 				Wrap[8] <= recData[0];
+				DontWriteZeros <= recData[7];
+				HighRAMBits <= lADR[18:9];
+			end
 			12'h004:
 				Wrap[7:0] <= recData;
 			default:
@@ -89,10 +99,12 @@ begin
 				begin
 					WrapCounter <= 0;
 					lADR <= lADR + (512 - Wrap) + 1;
+					HighRAMBits <= addr[18:9];
 				end
-				SPI_HAS_DATA <= 1;
+				if(!DontWriteZeros || recData) SPI_HAS_DATA <= 1;
 				SPI_D <= recData;
 				SPI_A <= lADR;
+				if(Wrap) SPI_A[18:9] <= HighRAMBits;
 			end
 		endcase
 	end	

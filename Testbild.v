@@ -46,6 +46,22 @@ reg[7:0] L2_Y_OFFSET = 8'b00000000;
 reg[8:0] L3_X_OFFSET = 9'b000000000;
 reg[7:0] L3_Y_OFFSET = 8'b00000000;
 
+reg[8:0] L1_X_TOPLEFT = 9'b000000000;
+reg[7:0] L1_Y_TOPLEFT = 8'b000000000;
+reg[8:0] L1_X_BOTTOMRIGHT = 9'd320;
+reg[7:0] L1_Y_BOTTOMRIGHT = 8'd240;
+reg[8:0] L2_X_TOPLEFT = 9'b000000000;
+reg[7:0] L2_Y_TOPLEFT = 8'b000000000;
+reg[8:0] L2_X_BOTTOMRIGHT = 9'd320;
+reg[7:0] L2_Y_BOTTOMRIGHT = 8'd240;
+reg[8:0] L3_X_TOPLEFT = 9'b000000000;
+reg[7:0] L3_Y_TOPLEFT = 8'b000000000;
+reg[8:0] L3_X_BOTTOMRIGHT = 9'd320;
+reg[7:0] L3_Y_BOTTOMRIGHT = 8'd240;
+
+
+
+
 reg L1_ACTIVE = 1;
 reg L2_ACTIVE = 1;
 reg L3_ACTIVE = 1;
@@ -257,7 +273,9 @@ Sprite Sprite_26(.line(line), .pixel(pixel), .C_ADR(SpriteConfigAdr),
 reg [7:0] GeneratedPixel = 0;
 reg NewPixelAvailable = 0;
 reg ColorRAM_W = 0;
- 
+
+reg SPI_GOT_DATA_B = 0;
+
 wire [7:0]ColorPixel;
 
 reg [3:0]ColorState = 0;
@@ -533,34 +551,73 @@ begin
 			SPI_GOT_DATA <= 0;
 			if((SPI_A >= 20'h80000) && (SPI_A < 20'h80100))
 			begin
-				case(SPI_A[3:0])
-				4'h0:
+				case(SPI_A[7:0])
+				8'h0:
 					L1_X_OFFSET[7:0] <= SPI_D;
-				4'h1:
+				8'h1:
 					L1_X_OFFSET[8] <= SPI_D[0];
-				4'h2:
+				8'h2:
 					L1_Y_OFFSET <= SPI_D;
-				4'h3:
+				8'h3:
 					L2_X_OFFSET[7:0] <= SPI_D;
-				4'h4:
+				8'h4:
 					L2_X_OFFSET[8] <= SPI_D[0];
-				4'h5:
+				8'h5:
 					L2_Y_OFFSET <= SPI_D;
-				4'h6:
+				8'h6:
 					L3_X_OFFSET[7:0] <= SPI_D;
-				4'h7:
+				8'h7:
 					L3_X_OFFSET[8] <= SPI_D[0];
-				4'h8:
+				8'h8:
 					L3_Y_OFFSET <= SPI_D;
-				4'h9:
+				8'h9:
 				begin
 					L1_ACTIVE <= SPI_D[0];
 					L2_ACTIVE <= SPI_D[1];
 					L3_ACTIVE <= SPI_D[2];
 					ShowTestImage <= SPI_D[3];
 				end
-				4'hA:
+				8'hA:
 					BG_COLOR <= SPI_D;
+				8'h10:
+					L1_X_TOPLEFT[7:0] <= SPI_D;
+				8'h11:
+					L1_X_TOPLEFT[8] <= SPI_D[0];
+				8'h12:
+					L1_Y_TOPLEFT <= SPI_D;
+				8'h13:
+					L1_X_BOTTOMRIGHT[7:0] <= SPI_D;
+				8'h14:
+					L1_X_BOTTOMRIGHT[8] <= SPI_D[0];
+				8'h15:
+					L1_Y_BOTTOMRIGHT <= SPI_D;
+					
+				8'h18:
+					L2_X_TOPLEFT[7:0] <= SPI_D;
+				8'h19:
+					L2_X_TOPLEFT[8] <= SPI_D[0];
+				8'h1A:
+					L2_Y_TOPLEFT <= SPI_D;
+				8'h1B:
+					L2_X_BOTTOMRIGHT[7:0] <= SPI_D;
+				8'h1C:
+					L2_X_BOTTOMRIGHT[8] <= SPI_D[0];
+				8'h1D:
+					L2_Y_BOTTOMRIGHT <= SPI_D;
+				
+				8'h20:
+					L3_X_TOPLEFT[7:0] <= SPI_D;
+				8'h21:
+					L3_X_TOPLEFT[8] <= SPI_D[0];
+				8'h22:
+					L3_Y_TOPLEFT <= SPI_D;
+				8'h23:
+					L3_X_BOTTOMRIGHT[7:0] <= SPI_D;
+				8'h24:
+					L3_X_BOTTOMRIGHT[8] <= SPI_D[0];
+				8'h25:
+					L3_Y_BOTTOMRIGHT <= SPI_D;
+
 				endcase
 				State <= 8'h00;
 			end
@@ -671,7 +728,7 @@ begin
 	8'h21:  //Get pixel for RGB output
 	begin //Now the second address in on the adress pins.
 			
-		if((RAM_D != 8'h00) && (L1_ACTIVE))
+		if((RAM_D != 8'h00) && (L1_ACTIVE) && (pixel >= L1_X_TOPLEFT) && (pixel <= L1_X_BOTTOMRIGHT) && (line >= L1_Y_TOPLEFT) && (line <= L1_Y_BOTTOMRIGHT))
 		begin
 			Bufferedpixel <= RAM_D;
 			State <= 8'h00;
@@ -721,7 +778,7 @@ begin
 	end
 	8'h22:
 	begin
-		if((RAM_D != 8'h00) && (L2_ACTIVE))
+		if((RAM_D != 8'h00) && (L2_ACTIVE) && (pixel >= L2_X_TOPLEFT) && (pixel <= L2_X_BOTTOMRIGHT) && (line >= L2_Y_TOPLEFT) && (line <= L2_Y_BOTTOMRIGHT))
 		begin
 			Bufferedpixel <= RAM_D;
 			State <= 8'h00;
@@ -772,7 +829,7 @@ begin
 	begin
 		//PixelOut_E = 0;
 		
-		if((RAM_D != 8'h00) && (L3_ACTIVE))
+		if((RAM_D != 8'h00) && (L3_ACTIVE) && (pixel >= L3_X_TOPLEFT) && (pixel <= L3_X_BOTTOMRIGHT) && (line >= L3_Y_TOPLEFT) && (line <= L3_Y_BOTTOMRIGHT))
 		begin
 			Bufferedpixel <= RAM_D;
 		end
@@ -823,39 +880,79 @@ begin
 		PixelWrite <= 0;
 		PixelWrite[SpritePixelCounter_1[14:10]] <= 1;
 		SpriteWriteAddress <= SpritePixelCounter_1[9:0];
+		SPI_GOT_DATA_B <= SPI_GOT_DATA;
 		if(SPI_GOT_DATA)
 		begin
 			if((SPI_A >= 20'h80000) && (SPI_A < 20'h80100))
 			begin
 				SPI_GOT_DATA <= 0;
-				case(SPI_A[3:0])
-				4'h0:
+				case(SPI_A[7:0])
+				8'h0:
 					L1_X_OFFSET[7:0] <= SPI_D;
-				4'h1:
+				8'h1:
 					L1_X_OFFSET[8] <= SPI_D[0];
-				4'h2:
+				8'h2:
 					L1_Y_OFFSET <= SPI_D;
-				4'h3:
+				8'h3:
 					L2_X_OFFSET[7:0] <= SPI_D;
-				4'h4:
+				8'h4:
 					L2_X_OFFSET[8] <= SPI_D[0];
-				4'h5:
+				8'h5:
 					L2_Y_OFFSET <= SPI_D;
-				4'h6:
+				8'h6:
 					L3_X_OFFSET[7:0] <= SPI_D;
-				4'h7:
+				8'h7:
 					L3_X_OFFSET[8] <= SPI_D[0];
-				4'h8:
+				8'h8:
 					L3_Y_OFFSET <= SPI_D;
-				4'h9:
+				8'h9:
 				begin
 					L1_ACTIVE <= SPI_D[0];
 					L2_ACTIVE <= SPI_D[1];
 					L3_ACTIVE <= SPI_D[2];
 					ShowTestImage <= SPI_D[3];
 				end
-				4'hA:
+				8'hA:
 					BG_COLOR <= SPI_D;
+								8'h10:
+					L1_X_TOPLEFT[7:0] <= SPI_D;
+				8'h11:
+					L1_X_TOPLEFT[8] <= SPI_D[0];
+				8'h12:
+					L1_Y_TOPLEFT <= SPI_D;
+				8'h13:
+					L1_X_BOTTOMRIGHT[7:0] <= SPI_D;
+				8'h14:
+					L1_X_BOTTOMRIGHT[8] <= SPI_D[0];
+				8'h15:
+					L1_Y_BOTTOMRIGHT <= SPI_D;
+					
+				8'h18:
+					L2_X_TOPLEFT[7:0] <= SPI_D;
+				8'h19:
+					L2_X_TOPLEFT[8] <= SPI_D[0];
+				8'h1A:
+					L2_Y_TOPLEFT <= SPI_D;
+				8'h1B:
+					L2_X_BOTTOMRIGHT[7:0] <= SPI_D;
+				8'h1C:
+					L2_X_BOTTOMRIGHT[8] <= SPI_D[0];
+				8'h1D:
+					L2_Y_BOTTOMRIGHT <= SPI_D;
+				
+				8'h20:
+					L3_X_TOPLEFT[7:0] <= SPI_D;
+				8'h21:
+					L3_X_TOPLEFT[8] <= SPI_D[0];
+				8'h22:
+					L3_Y_TOPLEFT <= SPI_D;
+				8'h23:
+					L3_X_BOTTOMRIGHT[7:0] <= SPI_D;
+				8'h24:
+					L3_X_BOTTOMRIGHT[8] <= SPI_D[0];
+				8'h25:
+					L3_Y_BOTTOMRIGHT <= SPI_D;
+
 				endcase
 			end
 			else if(SPI_A >= 20'h81000 && SPI_A < 20'h82000)
@@ -885,10 +982,14 @@ begin
 			begin
 				State <= 8'h33;
 			end
+			else
+			begin
+				SPI_GOT_DATA <= 0;
+			end
 		end
 		else
 		//if(SpritePixelCounter >= 29695) State <= 8'h33;
-		if(SpritePixelCounter >= (1024 * 29)) State <= 8'h33;
+		if(SpritePixelCounter >= (1024 * 27)) State <= 8'h33;
 	end
 	
 	8'h33:
@@ -900,7 +1001,7 @@ begin
 		PixelWrite[SpritePixelCounter_1[14:10]] <= 1;
 		SpriteWriteAddress <= SpritePixelCounter_1[9:0];
 		State <= 8'h34;
-		if(SPI_GOT_DATA)
+		if(SPI_GOT_DATA_B)
 		begin
 			RAM_A <= SPI_A[18:0];
 			RAM_OE <= 1;
@@ -914,7 +1015,7 @@ begin
 		PixelWrite <= 0;
 		PixelWrite[SpritePixelCounter[14:10]] <= 1;
 		SpriteWriteAddress <= SpritePixelCounter[9:0];
-		if(SPI_GOT_DATA)
+		if(SPI_GOT_DATA_B)
 		begin
 			State <= 8'h35;
 			RAM_D_dir <= 0;
